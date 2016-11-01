@@ -49,3 +49,8 @@ NOTE: the last three fields tfidf, ntfidf, wtfidf may get removed or be made opt
 versions as they are redundant and can easily be calculated from the remaining fields. They are included
 for now for convenience but there is convenience/space trade-off. idf is included although it could 
 get calculated easily by the ndocs field from the summary file and the df field of this file. 
+
+## Multi-Threaded Operation
+
+This PR can be safely used in a pipeline which is run in multi-processed mode, e.g. in GCP, by duplicating
+the PR using GATE's duplication mechanism.
