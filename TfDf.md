@@ -11,6 +11,7 @@ in that annotation.
 * `inputAnnotationSet` (String, default empty for the default annotation set) the annotation set that should contain the input annotations and, if specified, containing annotations.
 * `inputAnnotationType` (String, required, default is "Token") the type of the annotations that represent terms. 
 * `keyFeature` (String, default empty for using the document content covered by the annotation) If this is specified, the value of this feature is used instead of the document content covered by the annotation.
+* `minTf` (Integer, default is 1): the minimum term frequency for a term to be saved to the output file. Note that if this is set to a value greater than 1, the terms which are not saved are still included in the term count in the summary file!
 * `sumsFileUrl` (URL, required) the URL of a TSV file where the summary statistics are written to (see below)
 * `tfDfFileUrl` (URL, required) the URL of a TSV file where the term statistics are written to (see below)
 
