@@ -1,3 +1,4 @@
 This plugin provides the following resources:
 
-* [[Processing Resource TfDf|TfDf]]
+* [[Processing Resource CorpusStatsPR|CorpusStatsPR]]
+* [[Processing Resource AssignStatsPR|AssignStatsPR]]
