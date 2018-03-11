@@ -14,3 +14,6 @@ Probability estimates:
 * Total number of contexts: ![.](http://chart.apis.google.com/chart?cht=tx&chl=N_c)
 * Number of contexts a term a occurs in one or more times: ![.](http://chart.apis.google.com/chart?cht=tx&chl=c(a))
 * Number of contexts the terms a and b cooccur in: ![.](http://chart.apis.google.com/chart?cht=tx&chl=c(a,b)=c(b,a))
+* The default way to calculate probabilities p(a) for a term a or p(a,b) for a pair (a,b) is ![.](http://chart.apis.google.com/chart?cht=tx&chl=p(t)=\frac{c(a)}{N_c}, p(a,b)=\frac{c(a,b)}{N_c})
+
+
