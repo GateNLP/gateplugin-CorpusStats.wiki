@@ -11,4 +11,6 @@ Probability estimates:
   * if a `splitAnnotationType` is specified, then contexts are confined to the areas between split annotations or a split annotation and the beginning or end of a span, this is called a split-span. 
   * if a `slidingWindowSize` is specified, then at least one context is created from the split-span. If the split-span is larger than the context window size (if there are more terms in the split-span) then a context is created for each sequence of `slidingWindowSize` terms withing the split-span. 
   * if a context does not contain at least two terms, it is ignored, however it is not checked if the terms are of the same or different types if two term types are used
-* \\( \sum_a \\)
+* ![http://mathurl.com/render.cgi?E%20%3D%20mc%20%5E%202%5Cnocache]
+* ![http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}]
+* ![\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}](https://latex.codecogs.com/svg.latex?x%3D%5Cfrac%7B-b%5Cpm%5Csqrt%7Bb%5E2-4ac%7D%7D%7B2a%7D)
