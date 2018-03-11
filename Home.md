@@ -1,4 +1,9 @@
-This plugin provides the following resources:
+# gateplugin-CorpusStats
 
-* [[Processing Resource CorpusStatsPR|CorpusStatsPR]]
-* [[Processing Resource AssignStatsPR|AssignStatsPR]]
+This is the gateplugin-CorpusStats developer/implementation documentation. 
+
+You may be interested instead in the (https://johann-petrak.github.io/gateplugin-CorpusStats/)[User Documentation]
+
+## Developer documentation
+
+* 
